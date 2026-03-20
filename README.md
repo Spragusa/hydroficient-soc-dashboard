@@ -37,3 +37,10 @@ See `/screenshots` for examples of:
 - Live data flow
 - Attack detection
 - Security alerts
+
+## Preview
+
+![Live Data](screenshots/screenshot-live-data-flow.png)
+![Attack Simulation](screenshots/screenshot-attack-simulator.png)
+![Rejected Attack](screenshots/screenshot_rejected_attack.png)
+![Security Alert](screenshots/screenshot_security_alert.png)
